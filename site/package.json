@@ -13,7 +13,7 @@
     "screenshot": "node scripts/screenshot.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.3.2"
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.4.14"
   }
 }
